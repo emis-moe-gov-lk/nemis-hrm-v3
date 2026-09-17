@@ -1,4 +1,5 @@
 /.phpunit.cache
+/.phpunit.cache/
 /node_modules
 /public/build
 /public/hot
@@ -8,10 +9,8 @@
 /storage_bak/oauth-private.key
 /storage_bak/oauth-public.key
 /vendor
-.env
 .env.backup
 .env.docker
-.env.production
 .phpactor.json
 .phpunit.result.cache
 Homestead.json
@@ -22,6 +21,49 @@ yarn-error.log
 /.fleet
 /.idea
 /.nova
-/.vscode
 /.zed
 config.bat
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Archives / binaries
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.bak
+*.tmp
+
+# Agent / scratch files
+/.codex
+/.claude
+/.aider*
+/.replit
+.cursorignore
+
+# Laravel runtime
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+/storage/app/private/
+/storage/app/public/
+/storage/framework/cache/data/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/framework/mpdf/
+/storage/framework/testing/
+/storage/logs/*.log
+!/storage/logs/.gitignore
+
+# Database dumps (keep migrations/*.php)
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.sql
